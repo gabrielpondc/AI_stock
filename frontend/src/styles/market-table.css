@@ -1,0 +1,48 @@
+.market-table-wrapper {
+  padding: 8px 12px;
+  overflow-x: auto;
+}
+.market-table-wrapper .ant-table {
+  background: transparent;
+}
+.market-table-wrapper .ant-table-wrapper {
+  min-width: 760px;
+}
+.market-table-wrapper--dark .ant-table {
+  background: rgba(15, 23, 42, 0.65);
+}
+.market-table-wrapper--dark .ant-table-thead > tr > th {
+  color: #cbd5f5;
+  background: rgba(15, 23, 42, 0.75);
+  border-color: rgba(255, 255, 255, 0.08);
+}
+.market-table-wrapper--dark .ant-table-tbody > tr > td {
+  border-color: rgba(255, 255, 255, 0.08);
+  color: #f5f7ff;
+}
+.market-table-wrapper .ant-table-tbody > tr:hover > td {
+  background: rgba(0, 0, 0, 0.04);
+}
+.market-table-wrapper--dark .ant-table-tbody > tr:hover > td {
+  background: rgba(255, 255, 255, 0.08);
+}
+.text-rise {
+  color: #f64c69;
+  font-weight: 600;
+}
+.text-fall {
+  color: #56d488;
+  font-weight: 600;
+}
+.text-neutral {
+  color: #b0b8c6;
+}
+.table-header-with-action {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 4px;
+}
+.table-header-with-action span {
+  font-weight: 500;
+}
